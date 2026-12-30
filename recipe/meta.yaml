@@ -1,5 +1,5 @@
 {% set name = "ee-client" %}
-{% set version = "3.4.0" %}
+{% set version = "3.4.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name|replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 3b000fd5b1f148d6db0b1a6a157c7751a2c1a65bfd844d7065f1ff1c6a6f1316
+  sha256: f01b28bd44963f1933fcd482e3d11924a5658d1b2ccf969c601ef66498939233
 
 build:
   noarch: python
